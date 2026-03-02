@@ -1,0 +1,16 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# config.yaml  — FBI Gun Data Analysis
+# ──────────────────────────────────────────────────────────────────────────────
+
+data:
+  raw_path: data/gun_data.csv
+
+analysis:
+  outlier_states: [Kentucky]          # States with administrative inflation
+  primary_metric: gun_sales           # handgun + long_gun composite
+  top_n_states: 10                    # How many states to show in rankings
+  start_year: 1999                    # First full calendar year in dataset
+  end_year: 2016                      # Last full calendar year in dataset
+
+output:
+  figures_dir: reports/figures
